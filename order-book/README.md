@@ -1,4 +1,4 @@
-# Limit Order Book
+# C++ Matching Engine
 
 Replay limit orders and cancellations. A Python reference model checks every fill and best quote across 5,000 events.
 
