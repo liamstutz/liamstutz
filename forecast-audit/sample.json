@@ -1,0 +1,93 @@
+{
+  "asOf": "2026-12-30",
+  "forecasts": [
+    {
+      "metric": "wti",
+      "issued": "2026-11-26",
+      "as_of": "2026-11-24",
+      "start_value": 82.24,
+      "z": -1.4213473615820713,
+      "direction": 1,
+      "end_value": 84.71,
+      "end_date": "2026-12-03",
+      "hit": true
+    },
+    {
+      "metric": "wti_brent",
+      "issued": "2026-11-26",
+      "as_of": "2026-11-24",
+      "start_value": -9.560000000000002,
+      "z": -1.001359509246327,
+      "direction": 1,
+      "end_value": -14.810000000000002,
+      "end_date": "2026-12-03",
+      "hit": false
+    },
+    {
+      "metric": "crack_321",
+      "issued": "2026-11-26",
+      "as_of": "2026-11-24",
+      "start_value": 33.498000000000026,
+      "z": -1.0817781688676689,
+      "direction": 1,
+      "end_value": 31.182,
+      "end_date": "2026-12-03",
+      "hit": false
+    },
+    {
+      "metric": "brent",
+      "issued": "2026-12-03",
+      "as_of": "2026-12-01",
+      "start_value": 98.28,
+      "z": 1.1910538841875145,
+      "direction": -1,
+      "end_value": 90.83,
+      "end_date": "2026-12-10",
+      "hit": true
+    },
+    {
+      "metric": "wti_brent",
+      "issued": "2026-12-03",
+      "as_of": "2026-12-01",
+      "start_value": -11.560000000000002,
+      "z": -1.0523559781555651,
+      "direction": 1,
+      "end_value": -7.079999999999998,
+      "end_date": "2026-12-10",
+      "hit": true
+    },
+    {
+      "metric": "brent",
+      "issued": "2026-12-10",
+      "as_of": "2026-12-08",
+      "start_value": 101.36,
+      "z": 1.6408359065876175,
+      "direction": -1,
+      "end_value": 92.59,
+      "end_date": "2026-12-17",
+      "hit": true
+    },
+    {
+      "metric": "wti_brent",
+      "issued": "2026-12-10",
+      "as_of": "2026-12-08",
+      "start_value": -17.150000000000006,
+      "z": -1.5193142428201505,
+      "direction": 1,
+      "end_value": -8.920000000000002,
+      "end_date": "2026-12-17",
+      "hit": true
+    },
+    {
+      "metric": "crack_321",
+      "issued": "2026-12-10",
+      "as_of": "2026-12-08",
+      "start_value": 27.580000000000002,
+      "z": -1.7628135769903854,
+      "direction": 1,
+      "end_value": 25.964,
+      "end_date": "2026-12-17",
+      "hit": false
+    }
+  ]
+}

@@ -6,6 +6,9 @@ My favorite part of building Clutch is making a matchup work across devices. One
 
 ## Projects
 
+- **[Limit Order Book](https://github.com/liamstutz/liamstutz/tree/main/order-book)** (C++20) — Replay limit orders and cancellations. A Python reference model checks every fill and best quote across 5,000 events.
+- **[Gas Storage Optimizer](https://github.com/liamstutz/liamstutz/tree/main/gas-storage)** (Python) — Choose when to inject or withdraw gas under capacity limits, daily flow limits and fees. Checked against exhaustive search on 256 price curves.
+- **[Oil Forecast Audit](https://github.com/liamstutz/liamstutz/tree/main/forecast-audit)** (Python + SQLite) — Did my oil calls beat always predicting a rise? Recompute each outcome from prices and compare both approaches at a chosen cutoff.
 - **[Commodity Market Monitor](https://github.com/liamstutz/commodity-market-monitor)** — I wanted a public record of my oil market calls, including the misses. A weekday pipeline checks EIA and CFTC data, publishes forecasts, and scores them as new prices come in. [View the dashboard](https://liamstutz.github.io/commodity-market-monitor/).
 - **[Blackstart](https://github.com/liamstutz/blackstart)** — How long can a portable battery keep a fridge and router running during an outage? The planner accounts for startup surges and battery reserves, then shows which appliances to switch off first.
 - **[Second Socket](https://github.com/liamstutz/second-socket)** — I started building PCs in seventh grade. This is the tool I wanted at the workbench. It reads repair notes, checks parts for compatibility, and finds the donor PCs that get the most machines running on a fixed budget.
