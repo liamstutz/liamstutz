@@ -1,16 +1,13 @@
-## Hi there 👋
+# Liam Stutz
 
-<!--
-**liamstutz/liamstutz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study petroleum engineering at UT Austin and build software for energy markets. I also co-founded [Clutch](https://playonclutch.com), a sports prediction game for friends.
 
-Here are some ideas to get you started:
+My favorite part of building Clutch is making a matchup work across devices. One friend can make a pick on an iPhone, the other can play on the web, and both see the same result when the game ends.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **[Commodity Market Monitor](https://github.com/liamstutz/commodity-market-monitor)** — I wanted a public record of my oil market calls, including the misses. A weekday pipeline checks EIA and CFTC data, publishes forecasts, and scores them as new prices come in. [View the dashboard](https://liamstutz.github.io/commodity-market-monitor/).
+- **[Blackstart](https://github.com/liamstutz/blackstart)** — How long can a portable battery keep a fridge and router running during an outage? The planner accounts for startup surges and battery reserves, then shows which appliances to switch off first.
+- **[Second Socket](https://github.com/liamstutz/second-socket)** — I started building PCs in seventh grade. This is the tool I wanted at the workbench. It reads repair notes, checks parts for compatibility, and finds the donor PCs that get the most machines running on a fixed budget.
+
+[Open-source contributions](https://github.com/search?q=is%3Apr+author%3Aliamstutz+-user%3Aliamstutz&type=pullrequests) · [Clutch waitlist](https://playonclutch.com)
